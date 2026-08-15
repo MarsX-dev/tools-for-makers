@@ -10,6 +10,7 @@ Here are some of the most important websites that I use on a daily basis:
 
 - [Product Hunt](https://producthunt.com) - Gain your first users.
 - [Indie Hackers](https://indiehackers.com) - Learn & promote yourself.
+- [IdeaHunter](https://ideahunter.today) - Validate demand-backed startup ideas.
 - [Acquire](https://acquire.com) - Sell or buy small projects.
 - [Hacker News](https://news.ycombinator.com) - Fresh news for makers.
 - [Paul Graham](https://paulgraham.com) - Learn the eternal wisdom.
